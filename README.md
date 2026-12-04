@@ -2,7 +2,7 @@
 
 The seeder half of a two-stage ArchiveTeam-style project for
 [Baidu Tieba](https://tieba.baidu.com/) (百度贴吧).
-[`tieba-grab`](https://github.com/kanuvutiq/tieba-grab)'s `pipeline.py` is
+[`tieba-grab`](https://github.com/snavorious/tieba-grab)'s `pipeline.py` is
 stage two: it consumes `thread:<tid>` items a tracker hands it. This is
 stage one.
 
